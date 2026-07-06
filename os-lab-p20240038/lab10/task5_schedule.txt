@@ -1,0 +1,33 @@
+=== my username ===
+se-rith-chankolboth
+=== installed cron jobs ===
+
+# Lab10 GRADED session job - fires once at 2:30 PM on 2026-06-16 (lab session)
+30 14 16 6 * /home/se-rith-chankolboth/bin/lab_session_job >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_session_job.log 2>&1
+
+# Lab10 GRADED deadline job - fires once at 2:30 PM on 2026-06-22 (before deadline)
+30 14 22 6 * /home/se-rith-chankolboth/bin/deadline_job >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_deadline_job.log 2>&1
+
+* * * * * /home/se-rith-chankolboth/bin/timed_job /home/se-rith-chankolboth/os-se-p20240038/final-exam/partE_automation/logs/cron_recurring.log
+35 14 30 6 * /home/se-rith-chankolboth/bin/timed_job /home/se-rith-chankolboth/os-se-p20240038/final-exam/partE_automation/logs/cron_oneshot.log
+*/5 * * * * /home/se-rith-chankolboth/bin/backup_exam
+0 16 30 6 * /home/se-rith-chankolboth/bin/backup_exam
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+# Lab10 heartbeat - runs every minute
+* * * * * date '+\%Y-\%m-\%d \%H:\%M:\%S heartbeat' >> $HOME/os-lab-automation/logs/heartbeat.log 2>&1
+# Lab10 file backup - every 2 minutes (TEST interval)
+*/2 * * * * /home/se-rith-chankolboth/bin/backup_project >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_backup.log 2>&1
+# Lab10 maintenance - log rotation + health check, every 2 minutes (TEST interval)
+*/2 * * * * /home/se-rith-chankolboth/bin/maintenance >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_maintenance.log 2>&1
+# Lab10 my own job - disk watcher (TEST interval)
+*/2 * * * * /home/se-rith-chankolboth/bin/my_automation >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_my_automation.log 2>&1
+=== archives produced by cron ===
+/home/se-rith-chankolboth/os-lab-automation/backups/project_20260616_161018.tar.gz
+/home/se-rith-chankolboth/os-lab-automation/backups/project_20260616_161017.tar.gz
+/home/se-rith-chankolboth/os-lab-automation/backups/project_20260616_161016.tar.gz
+=== backup log (note the new timestamps from cron) ===
+=== captured cron output (empty = clean) ===
+Usage: backup_project <project_dir> <backup_dir>

@@ -1,0 +1,11 @@
+=== public DR permissions ===
+drwxr-x--x 21 se-rith-chankolboth se-rith-chankolboth 4096 Jul  6 15:44 /home/se-rith-chankolboth
+drwxrwxr-x  5 se-rith-chankolboth se-rith-chankolboth 4096 Jul  6 15:44 /home/se-rith-chankolboth/os-lab-deadlock
+drwxr-xr-x  2 se-rith-chankolboth se-rith-chankolboth 4096 Jul  6 15:44 /home/se-rith-chankolboth/os-lab-deadlock/public_dr_alpha
+total 0
+-rw-rw-rw- 1 se-rith-chankolboth se-rith-chankolboth 0 Jul  6 15:44 vault.lock
+=== running cross sync processes ===
+se-rith+ 3893776  0.0  0.0   7340  3580 pts/1    S+   15:44   0:00 /bin/bash /home/se-rith-chankolboth/bin/cross_sync_alpha
+=== partner role ===
+Partner username: se-thai-monika
+My role: Player A

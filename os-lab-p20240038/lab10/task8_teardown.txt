@@ -1,0 +1,67 @@
+=== crontab BEFORE teardown ===
+
+# Lab10 GRADED session job - fires once at 2:30 PM on 2026-06-16 (lab session)
+30 14 16 6 * /home/se-rith-chankolboth/bin/lab_session_job >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_session_job.log 2>&1
+
+# Lab10 GRADED deadline job - fires once at 2:30 PM on 2026-06-22 (before deadline)
+30 14 22 6 * /home/se-rith-chankolboth/bin/deadline_job >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_deadline_job.log 2>&1
+
+* * * * * /home/se-rith-chankolboth/bin/timed_job /home/se-rith-chankolboth/os-se-p20240038/final-exam/partE_automation/logs/cron_recurring.log
+35 14 30 6 * /home/se-rith-chankolboth/bin/timed_job /home/se-rith-chankolboth/os-se-p20240038/final-exam/partE_automation/logs/cron_oneshot.log
+*/5 * * * * /home/se-rith-chankolboth/bin/backup_exam
+0 16 30 6 * /home/se-rith-chankolboth/bin/backup_exam
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+# Lab10 heartbeat - runs every minute
+* * * * * date '+\%Y-\%m-\%d \%H:\%M:\%S heartbeat' >> $HOME/os-lab-automation/logs/heartbeat.log 2>&1
+# Lab10 file backup - every 2 minutes (TEST interval)
+*/2 * * * * /home/se-rith-chankolboth/bin/backup_project >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_backup.log 2>&1
+# Lab10 maintenance - log rotation + health check, every 2 minutes (TEST interval)
+*/2 * * * * /home/se-rith-chankolboth/bin/maintenance >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_maintenance.log 2>&1
+# Lab10 my own job - disk watcher (TEST interval)
+*/2 * * * * /home/se-rith-chankolboth/bin/my_automation >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_my_automation.log 2>&1
+=== crontab AFTER teardown (only GRADED jobs should remain) ===
+
+# Lab10 GRADED session job - fires once at 2:30 PM on 2026-06-16 (lab session)
+30 14 16 6 * /home/se-rith-chankolboth/bin/lab_session_job >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_session_job.log 2>&1
+
+# Lab10 GRADED deadline job - fires once at 2:30 PM on 2026-06-22 (before deadline)
+30 14 22 6 * /home/se-rith-chankolboth/bin/deadline_job >> /home/se-rith-chankolboth/os-lab-automation/logs/cron_deadline_job.log 2>&1
+
+* * * * * /home/se-rith-chankolboth/bin/timed_job /home/se-rith-chankolboth/os-se-p20240038/final-exam/partE_automation/logs/cron_recurring.log
+35 14 30 6 * /home/se-rith-chankolboth/bin/timed_job /home/se-rith-chankolboth/os-se-p20240038/final-exam/partE_automation/logs/cron_oneshot.log
+*/5 * * * * /home/se-rith-chankolboth/bin/backup_exam
+0 16 30 6 * /home/se-rith-chankolboth/bin/backup_exam
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+# Lab10 file backup - every 2 minutes (TEST interval)
+# Lab10 my own job - disk watcher (TEST interval)
+=== final automation tree ===
+/home/se-rith-chankolboth/os-lab-automation
+/home/se-rith-chankolboth/os-lab-automation/backups
+/home/se-rith-chankolboth/os-lab-automation/backups/project_20260616_161016.tar.gz
+/home/se-rith-chankolboth/os-lab-automation/backups/project_20260616_161017.tar.gz
+/home/se-rith-chankolboth/os-lab-automation/backups/project_20260616_161018.tar.gz
+/home/se-rith-chankolboth/os-lab-automation/cron_tasks
+/home/se-rith-chankolboth/os-lab-automation/cron_tasks/deadline_job.out
+/home/se-rith-chankolboth/os-lab-automation/cron_tasks/session_job.out
+/home/se-rith-chankolboth/os-lab-automation/logs
+/home/se-rith-chankolboth/os-lab-automation/logs/archive
+/home/se-rith-chankolboth/os-lab-automation/logs/cron_backup.log
+/home/se-rith-chankolboth/os-lab-automation/logs/cron_maintenance.log
+/home/se-rith-chankolboth/os-lab-automation/logs/cron_my_automation.log
+/home/se-rith-chankolboth/os-lab-automation/logs/health_report.log
+/home/se-rith-chankolboth/os-lab-automation/logs/heartbeat.log
+/home/se-rith-chankolboth/os-lab-automation/logs/my_automation.log
+/home/se-rith-chankolboth/os-lab-automation/project
+/home/se-rith-chankolboth/os-lab-automation/project_compressed.tar.gz
+/home/se-rith-chankolboth/os-lab-automation/project/docs
+/home/se-rith-chankolboth/os-lab-automation/project_plain.tar
+/home/se-rith-chankolboth/os-lab-automation/project/README.md
+/home/se-rith-chankolboth/os-lab-automation/project/src
+/home/se-rith-chankolboth/os-lab-automation/restore_demo
+/home/se-rith-chankolboth/os-lab-automation/restore_demo/project

@@ -1,0 +1,13 @@
+=== sync script permissions ===
+-rwxrwxr-x 1 se-rith-chankolboth se-rith-chankolboth 514 Jul  6 15:44 /home/se-rith-chankolboth/bin/sync_down
+-rwxrwxr-x 1 se-rith-chankolboth se-rith-chankolboth 499 Jul  6 15:44 /home/se-rith-chankolboth/bin/sync_up
+=== sync_up lock order ===
+echo "sync_up: waiting for Vault Alpha"
+echo "sync_up: locked Vault Alpha"
+echo "sync_up: waiting for Vault Beta"
+echo "sync_up: locked Vault Beta"
+=== sync_down lock order ===
+echo "sync_down: waiting for Vault Beta"
+echo "sync_down: locked Vault Beta"
+echo "sync_down: waiting for Vault Alpha"
+echo "sync_down: locked Vault Alpha"

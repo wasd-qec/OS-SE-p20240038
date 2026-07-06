@@ -1,0 +1,11 @@
+=== working folder ===
+/home/se-rith-chankolboth/os-lab-deadlock
+=== vault directories ===
+drwxrwxr-x 2 se-rith-chankolboth se-rith-chankolboth 4096 Jul  6 15:44 /home/se-rith-chankolboth/os-lab-deadlock/vault_alpha
+drwxrwxr-x 2 se-rith-chankolboth se-rith-chankolboth 4096 Jul  6 15:44 /home/se-rith-chankolboth/os-lab-deadlock/vault_beta
+=== vault lock files ===
+-rw-rw-r-- 1 se-rith-chankolboth se-rith-chankolboth 0 Jul  6 15:44 /home/se-rith-chankolboth/os-lab-deadlock/vault_alpha/vault.lock
+-rw-rw-r-- 1 se-rith-chankolboth se-rith-chankolboth 0 Jul  6 15:44 /home/se-rith-chankolboth/os-lab-deadlock/vault_beta/vault.lock
+=== vault marker files ===
+Vault Alpha local resource for p20240038
+Vault Beta local resource for p20240038

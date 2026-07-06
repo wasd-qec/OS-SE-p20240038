@@ -1,0 +1,7 @@
+=== running sync processes ===
+se-rith+ 3893756  0.0  0.0   7340  3664 pts/1    S+   15:44   0:00 /bin/bash /home/se-rith-chankolboth/bin/sync_up
+se-rith+ 3893760  0.0  0.0   7340  3628 pts/1    S+   15:44   0:00 /bin/bash /home/se-rith-chankolboth/bin/sync_down
+=== explanation ===
+sync_up holds Alpha and waits for Beta.
+sync_down holds Beta and waits for Alpha.
+This is circular wait, so neither script can continue.

@@ -1,0 +1,10 @@
+=== sync_timeout permissions ===
+-rwxrwxr-x 1 se-rith-chankolboth se-rith-chankolboth 585 Jul  6 15:44 /home/se-rith-chankolboth/bin/sync_timeout
+=== timeout evidence ===
+sync_timeout: waiting for Vault Alpha
+sync_timeout: locked Vault Alpha
+sync_timeout: waiting for Vault Beta
+ERROR: could not lock Vault Beta within 5 seconds
+exit status: 2
+=== process check after stopping old script ===
+se-rith+ 3894126  0.0  0.0   7340  3668 pts/1    S+   15:45   0:00 /bin/bash /home/se-rith-chankolboth/bin/sync_down

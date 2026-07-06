@@ -1,0 +1,15 @@
+=== teardown script ===
+-rwxrwxr-x 1 se-rith-chankolboth se-rith-chankolboth 334 Jul  6 15:44 /home/se-rith-chankolboth/bin/teardown
+=== process check ===
+No sync processes found.
+=== final working folder ===
+/home/se-rith-chankolboth/os-lab-deadlock
+/home/se-rith-chankolboth/os-lab-deadlock/public_dr_alpha
+/home/se-rith-chankolboth/os-lab-deadlock/public_dr_alpha/vault.lock
+/home/se-rith-chankolboth/os-lab-deadlock/README.md
+/home/se-rith-chankolboth/os-lab-deadlock/vault_alpha
+/home/se-rith-chankolboth/os-lab-deadlock/vault_alpha/README.txt
+/home/se-rith-chankolboth/os-lab-deadlock/vault_alpha/vault.lock
+/home/se-rith-chankolboth/os-lab-deadlock/vault_beta
+/home/se-rith-chankolboth/os-lab-deadlock/vault_beta/README.txt
+/home/se-rith-chankolboth/os-lab-deadlock/vault_beta/vault.lock
